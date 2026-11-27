@@ -1,10 +1,10 @@
 # Shipwreck Sampling Game
 
-A one-file browser game for the maritime archaeology sampling tutorial (ARCH3208 / ARCH8151). Students play a Southern Seas Heritage Trust archaeologist. They work through all four wrecks (amphora mound, oak hull, iron steamer, drowned landscape), spend a $5,000 budget at each, and get a score and a newspaper headline per site. The four scores add up to a total out of 400, which decides a final career:
+A one-file browser game for the maritime archaeology sampling tutorial (ARCH3208 / ARCH8151). Students play a Southern Seas Heritage Trust archaeologist. They work through all four wrecks (amphora mound, oak hull, iron steamer, drowned landscape), spend a $5,000 budget at each, and get a score and a newspaper headline per site. The four scores add up to a total out of 400, which shows how much they have changed what we know about the past and decides a final career:
 
 | Total | Career |
 |---|---|
-| 320+ | Famous leading archaeologist |
+| 320+ | The archaeologist who rewrote the past |
 | 220-319 | Experienced professional |
 | 100-219 | Landlubber with more to learn |
 | under 100 | Fired from the project |
